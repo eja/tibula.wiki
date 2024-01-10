@@ -24,9 +24,3 @@ Explore the user management capabilities of Tibula. Learn how to create new user
 or
 [Watch it](https://www.youtube.com/watch?v=0Ebq_Mq6GfQ)
 
-## Get Started with Tibula
-
-Whether you're an experienced user or a newcomer, our Tibula Wiki is here to guide you through every aspect of Tibula's functionality. Explore the tutorials and documentation to make the most of Tibula for efficient database management.
-
-Start exploring Tibula now and empower your data management journey!
-
