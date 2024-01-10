@@ -7,7 +7,7 @@ Learn how to download and install Tibula on your system with our step-by-step in
 
 [Read Installation Guide](https://github.com/eja/tibula/wiki/Installation)
 or
-[Watch it](https://www.youtube.com/watch?v=9pTmJWy2VB0)
+[Watch it](https://youtu.be/9pTmJWy2VB0)
 
 ## Creating an Address Book Module
 
@@ -15,12 +15,12 @@ Discover how to create a new "Address Book" module in Tibula. Follow the tutoria
 
 [Read Address Book Module Tutorial](https://github.com/eja/tibula/wiki/Modules-and-Fields)
 or
-[Watch it](https://www.youtube.com/watch?v=nxdduf3wguc)
+[Watch it](https://youtu.be/nxdduf3wguc)
 ## User Management and Permissions
 
 Explore the user management capabilities of Tibula. Learn how to create new users, assign permissions, and establish user hierarchies. The tutorial guides you through setting up user groups, connecting modules, and sharing permissions seamlessly.
 
 [Read User Management Tutorial](https://github.com/eja/tibula/wiki/Users-and-Permissions)
 or
-[Watch it](https://www.youtube.com/watch?v=0Ebq_Mq6GfQ)
+[Watch it](https://youtu.be/0Ebq_Mq6GfQ)
 
