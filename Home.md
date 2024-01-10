@@ -1,4 +1,3 @@
-Welcome to the Tibula Wiki – Your Comprehensive Guide to Tibula Database Management!
 
 ## Introduction
 
