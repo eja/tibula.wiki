@@ -1,6 +1,4 @@
 
-## Introduction
-
 Tibula is a robust and flexible database management tool designed to streamline your data organization and user access. Whether you're a seasoned database administrator or a newcomer to the world of database management, Tibula offers a user-friendly interface and powerful features to meet your needs.
 
 ## Installation Guide
