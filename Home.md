@@ -5,7 +5,7 @@ Tibula is a robust and flexible database management tool designed to streamline 
 
 Learn how to download and install Tibula on your system with our step-by-step installation guide. Follow the instructions to set up Tibula and explore its capabilities in no time.
 
-[Read Installation Guide](https://github.com/eja/tibula/wiki/Installation)
+[Read Installation Guide](../Installation)
 or
 [Watch it](https://youtu.be/9pTmJWy2VB0)
 
@@ -13,14 +13,19 @@ or
 
 Discover how to create a new "Address Book" module in Tibula. Follow the tutorial to add modules, define fields, and customize translations. This walkthrough provides detailed insights into building and managing modules within Tibula.
 
-[Read Address Book Module Tutorial](https://github.com/eja/tibula/wiki/Modules-and-Fields)
+[Read Address Book Module Tutorial](../Modules-and-Fields)
 or
 [Watch it](https://youtu.be/nxdduf3wguc)
 ## User Management and Permissions
 
 Explore the user management capabilities of Tibula. Learn how to create new users, assign permissions, and establish user hierarchies. The tutorial guides you through setting up user groups, connecting modules, and sharing permissions seamlessly.
 
-[Read User Management Tutorial](https://github.com/eja/tibula/wiki/Users-and-Permissions)
+[Read User Management Tutorial](../Users-and-Permissions)
 or
 [Watch it](https://youtu.be/0Ebq_Mq6GfQ)
 
+## API Usage
+
+For advanced users, check out our comprehensive API Usage guide to interact programmatically with Tibula. This guide covers authentication, performing searches, creating new records, saving data, and deleting records in the "ejaTranslations" module.
+
+[Read the API Usage](../API)
