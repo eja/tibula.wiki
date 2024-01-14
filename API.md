@@ -70,7 +70,7 @@ To create a new translation, use the `Action` set to "new". This will return a n
 
 The server will respond with a new ID.
 
-## Saving Data
+## Saving or Updating Data
 
 Once you have the new ID, save the data by passing the new `Values`, the `Session`, and the `Action` set to "save."
 
