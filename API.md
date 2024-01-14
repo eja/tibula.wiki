@@ -104,3 +104,6 @@ To delete data, pass the `Action` set to "delete," the `ModuleName` and the `Id`
   "Id": "existing_data_id_to_delete"
 }
 ```
+
+## Note 
+Interactions with the server are performed using JSON POST requests. 
