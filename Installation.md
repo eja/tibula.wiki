@@ -17,24 +17,19 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 1. Run the following command to set up Tibula: 
     ```bash
-    tibula --setup
+    setup
     ```
-2. Provide the required information:
-    - Username (default: "admin").
-    - Password.
+2. Provide the required information
+
+3. Once the setup process is complete, a "start" and a `tibula.json` configuration file will be generated. 
 
 ## Step 4: Launch Tibula
 
-1. Launch Tibula with the following command:
+1. Launch Tibula by using the generated "start" script or with the following command:
     ```bash
-    tibula --start
+    tibula --config tibula.json --start
     ```
-2. Optionally, pass additional options:
-    - `--web-host` (default: "localhost").
-    - `--web-port` (default: 35248).
-    - `--web-path` (path for HTML/CSS templates).
-
-3. Access Tibula by navigating to the specified web host and port.
+2. Access Tibula by navigating to the specified web host and port.
 
 ## Step 5: Explore Tibula
 
