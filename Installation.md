@@ -17,7 +17,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 1. Run the following command to set up Tibula: 
     ```bash
-    setup
+    tibula --wizard
     ```
 2. Provide the required information
 
@@ -25,7 +25,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 ## Step 4: Launch Tibula
 
-1. Launch Tibula by using the generated "start" script or with the following command:
+1. Launch Tibula by using the following command:
     ```bash
     tibula --config tibula.json --start
     ```
